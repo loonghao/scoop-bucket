@@ -1,12 +1,12 @@
 {
-    "version": "0.3.8",
+    "version": "0.4.4",
     "description": "Experimental Rust rewrite of Rez package manager core components",
     "homepage": "https://github.com/loonghao/rez-next",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/loonghao/rez-next/releases/download/v0.3.8/rez-next-x86_64-pc-windows-msvc.zip",
-            "hash": "391194bd61591b0115a7edc3a21015a6b8fb145af9fa5445d6eb04b4482882f5"
+            "url": "https://github.com/loonghao/rez-next/releases/download/v0.4.4/rez-next-x86_64-pc-windows-msvc.zip",
+            "hash": "1d62d74ffd92dac2c9feb0950c2e32b5b14e30e34874897b31c305f36c152196"
         }
     },
     "bin": [
